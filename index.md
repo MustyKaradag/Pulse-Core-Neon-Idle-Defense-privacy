@@ -2,8 +2,8 @@
 
 **Effective Date:** December 30, 2026  
 **App Name:** Pulse Core: Neon Idle Defense (`com.karadag.pulsecore`)  
-**Developer:** [Your Developer Name]  
-**Contact Email:** [your-support-email@example.com]
+**Developer:** Mustafa Karadag  
+**Contact Email:** Mustafakaradag21@gmail.com
 
 This Privacy Policy explains how **Pulse Core** ("the App") handles information when you play the game on Android devices.
 
@@ -47,4 +47,4 @@ We may update this Privacy Policy if we add new features or services (such as cl
 
 ## 8. Contact Us
 If you have questions about this Privacy Policy or Pulse Core, contact us at:  
-**[your-support-email@example.com]**
+**mustafakaradag21@gmail.com**
